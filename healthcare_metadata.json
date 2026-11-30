@@ -1,0 +1,79 @@
+{
+    "tables": {
+        "healthcare": {
+            "primary_key": "age",
+            "columns": {
+                "age": {
+                    "sdtype": "id"
+                },
+                "sex": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Female",
+                        "Male"
+                    ],
+                    "high_cardinality": false
+                },
+                "lga": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Ikeduru",
+                        "Owerri",
+                        "Mbaitoli"
+                    ],
+                    "high_cardinality": false
+                },
+                "month": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "January",
+                        "February",
+                        "March",
+                        "April",
+                        "May",
+                        "June",
+                        "July",
+                        "August",
+                        "September",
+                        "October",
+                        "November",
+                        "December"
+                    ],
+                    "high_cardinality": false
+                },
+                "fever": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Yes",
+                        "No"
+                    ],
+                    "high_cardinality": false
+                },
+                "malaria_test": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Positive",
+                        "Negative"
+                    ],
+                    "high_cardinality": false
+                },
+                "bed_net_use": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Yes",
+                        "No"
+                    ],
+                    "high_cardinality": false
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V2"
+}
